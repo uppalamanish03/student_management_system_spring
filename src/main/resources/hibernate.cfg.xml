@@ -1,0 +1,23 @@
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">
+            oracle.jdbc.OracleDriver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:oracle:thin:@localhost:1521:XE
+        </property>
+
+        <property name="hibernate.connection.username">C##sample</property>
+        <property name="hibernate.connection.password">sample123</property>
+
+        
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <mapping class="com.example.productdemoo.Product"/>
+
+    </session-factory>
+</hibernate-configuration>
